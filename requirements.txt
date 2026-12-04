@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torch-geometric
+pydriller
+tree-sitter
+tree-sitter-python
+networkx
+xgboost
+scikit-learn
+pandas
+fastapi
+uvicorn
+PyGithub
